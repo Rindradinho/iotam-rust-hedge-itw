@@ -1,3 +1,5 @@
+/* Complete this file with your proposed implementation */
+
 use crate::{Entry, Level, MatchResult, Price};
 
 pub struct AskMarketMap {/* your choice here */}
@@ -22,7 +24,7 @@ impl AskMarketMap {
     pub fn get_all_price_levels(&self) -> impl IntoIterator<Item = Level> {
         [] // dummy iterator, replace with actual implementation
     }
-    /// Check if your book contains a specific entry by its id
+    /// Get all entries in the book (order does not matter)
     pub fn get_all_entries(&self) -> impl IntoIterator<Item = Entry> {
         [] // dummy iterator, replace with actual implementation
     }
