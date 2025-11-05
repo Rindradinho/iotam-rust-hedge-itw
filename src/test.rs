@@ -195,9 +195,11 @@ fn ask_single_bucket_matching_level_in_updated_bucket() {
 
     let all_entries = map_id_params(&market_map);
     assert_eq!(all_entries.len(), 7);
-    assert!(TEST_ENTRIES
-        .iter()
-        .all(|&EntryRef { id, .. }| all_entries.contains_key(id) ^ (id == "T7")));
+    assert!(
+        TEST_ENTRIES
+            .iter()
+            .all(|&EntryRef { id, .. }| all_entries.contains_key(id) ^ (id == "T7"))
+    );
 }
 
 #[test]
@@ -218,8 +220,10 @@ fn ask_single_bucket_multiple_matching() {
     assert_eq!(level_prices, vec![970, 950]);
     let all_entries = map_id_params(&market_map);
     assert_eq!(all_entries.len(), 3);
-    assert!(TEST_ENTRIES
-        .iter()
-        .all(|&EntryRef { id, .. }| all_entries.contains_key(id)
-            ^ (["T4", "T2", "T6", "T7", "T8"].contains(&id))));
+    assert!(
+        TEST_ENTRIES
+            .iter()
+            .all(|&EntryRef { id, .. }| all_entries.contains_key(id)
+                ^ (["T4", "T2", "T6", "T7", "T8"].contains(&id)))
+    );
 }
