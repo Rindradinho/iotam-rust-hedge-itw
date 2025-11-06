@@ -48,6 +48,8 @@ cargo test
 - You _may_ add helper methods (in any file other than `test.rs` or new ones) or derive more traits on provided types as needed.
 - Make sure your implementation passes all the provided tests.
 - Vibe coding is fine as long as you can **fully** explain your code and the choices you made (comments included).
+- There is not time constraints, your code will be reviewed at our office or if not possible in Google Meet.
+- Create a repository on github and open a pull request with your changes, add @vafanassieff and @Pantamis as reviewer.
 
 ---
 
